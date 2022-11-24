@@ -1,6 +1,6 @@
 # Blocks
 ## Soul Siphon
-### `//TODO: Insert image of Soul Siphon as an Item & also hanging from Crying Obsidian`
+### `//TODO: Insert image of Soul Siphon as an item & hanging from Crying Obsidian`
 The Soul Siphon, as the namesake of the mod, is central to getting started. 
 Functionally, it works as a pointed dripstone for souls, as opposed to liquids. 
 
