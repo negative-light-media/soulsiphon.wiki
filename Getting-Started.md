@@ -8,7 +8,11 @@ Soul Siphon is a small mod that introduces soul-based crafting to the game, usin
 
 # Quick Start
 ## Materials
-To begin, you'll need some Soul Sand (and/or Soul Soil), a couple Sculk Blocks, a Sculk Catalyst, a Pointed Dripstone, at least 10 Crying Obsidian, and optionally some Sand (and/or Red Sand). <br/>
+To begin, you'll need some Soul Sand (and/or Soul Soil), a couple Sculk Blocks, a Sculk Catalyst, a Pointed Dripstone, at least 11 Crying Obsidian, and optionally some Sand (and/or Red Sand). <br/>
 This will let you make a Soul Siphon, a Sculk Cauldron, and optionally Empty Weeping Urns. 
 > For crafting recipes see [Blocks & Items](https://github.com/Negative-light/soulsiphon/wiki/Blocks-&-Items).
 ## Setup
+`Insert Siphon/Cauldron stack image here` <br/>
+Similar to Mud over Pointed Dripstone over a Cauldron, you place the Soul Sand (or Soul Soil) on another block (Crying Obsidian shown) from which the Soul Siphon hangs off of. Below the Soul Siphon you may place a Sculk Cauldron such that it may catch the extracted souls. An air gap between the Soul Siphon and the Sculk Cauldron (not shown) is possible as well. 
+The Soul Sand (or Soul Soil) will be converted into Sand (or Red Sand) regardless of if a Sculk Cauldron is underneath or not. 
+
