@@ -21,6 +21,4 @@ The Soul Sand (or Soul Soil) will be converted into Sand (or Red Sand) regardles
 # Crafting with (Filled) Weeping Urns
 
 # And More!
-A few other blocks, including the Sculk Catalyst, can also receive souls from a Soul Siphon. 
-<br/> <br/>
-There are also a few surprises waiting for you to discover!
+A few other blocks, including the Sculk Catalyst, can also receive souls from a Soul Siphon. Otherwise, there are surprises waiting to be discovered. 
