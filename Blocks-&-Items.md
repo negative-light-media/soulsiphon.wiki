@@ -17,5 +17,5 @@ Crafted from: 1 Sculk Catalyst, 6 Crying Obsidian
 
 # Items
 ## Weeping Urn
-### //TODO: Insert images of both Empty Weeping Urn and Weeping Urn
+### `//TODO: Insert images of both Empty Weeping Urn and Weeping Urn`
 The Empty Weeping Urn works as a portable vessel to contain extracted souls. When filled, the Weeping Urn may be used to craft various soul-related items.
