@@ -22,3 +22,6 @@ The Empty Weeping Urn works as a portable vessel to contain extracted souls. Whe
 
 Crafted from: 1 Sand (or Red Sand) & 3 Crying Obsidian
 <br/> `Insert Empty Weeping Urn recipe image` 
+# Cauldron Recipes 
+
+# Weeping Urn Recipes
