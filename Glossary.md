@@ -1,0 +1,1 @@
+This page is for various definitions used throughout the mod's descriptions and design
