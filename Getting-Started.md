@@ -1,3 +1,8 @@
+---
+tags:
+  - mods/soul-siphon
+  - negative-light-media
+---
 # Introduction
 Whether you're starting a new world, creating a modpack, or just adding this to an existing world, welcome! 
 <br/> <br/>

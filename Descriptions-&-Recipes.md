@@ -1,3 +1,8 @@
+---
+tags:
+  - mods/soul-siphon
+  - negative-light-media
+---
 # Blocks
 ## Soul Siphon
 `Insert image of Soul Siphon as an item & hanging from Crying Obsidian` <br/>
